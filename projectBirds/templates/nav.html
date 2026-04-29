@@ -1,6 +1,10 @@
+{% load static %}
 <nav class="navbar navbar-expand-lg bg-warning">
   <div class="container">
-    <a class="navbar-brand" href="#">Birds</a>
+    <img src="{% static 'svgs/myna-bird.svg' %}" width="28" height="28" alt="" srcset="">
+    <a class="navbar-brand" href="{% url 'first-home' %}">
+      <span class="fw-bold">Birds</span>
+    </a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
       aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
@@ -20,10 +24,13 @@
             More
           </a>
           <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="{% url 'first-species' %}">Species</a></li>
-            <li><a class="dropdown-item" href="{% url 'first-location' %}">Location</a></li>
-            <li><a class="dropdown-item" href="{% url 'first-sponsor' %}">Sponsor Us</a></li>
+            <li><a class="dropdown-item" href="{% url 'second-species' %}">Species</a></li>
+            <li><a class="dropdown-item" href="{% url 'second-location' %}">Location</a></li>
+            <li><a class="dropdown-item" href="{% url 'second-sponsor' %}">Sponsor Us</a></li>
           </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{% url 'first-contacts' %}">Contact Us</a>
         </li>
       </ul>
     </div>

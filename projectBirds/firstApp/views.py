@@ -9,16 +9,8 @@ def about(request):
     context = {}
     return render(request,"firstApp/about.html", context)
 
-def species(request):
+def contacts(request):
     context = {}
-    return render(request,"firstApp/species.html", context)
-
-def location(request):
-    context = {}
-    return render(request,"firstApp/location.html", context)
-
-def sponsor(request):
-    context = {}
-    return render(request,"firstApp/sponsor.html", context)
+    return render(request,"firstApp/contacts.html", context)
 
 
